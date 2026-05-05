@@ -1,0 +1,74 @@
+ > Engr Joshua:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kingfish</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="menu" onclick="toggleMenu()">☰</div>
+  <h1>Kingfish</h1>
+  <div onclick="openCart()">🛒 <span id="cart-count">0</span></div>
+</header>
+
+<!-- SIDEBAR -->
+<div id="sidebar">
+  <span onclick="toggleMenu()">✕</span>
+  <a href="#">Shop All</a>
+  <a href="#">New</a>
+  <a href="#">Denim</a>
+  <a href="#">Tees</a>
+  <a href="#">Workwear</a>
+  <a href="#">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Rule Your Style</h2>
+  <p>Kingfish Collection 2026</p>
+  <button onclick="scrollToShop()">Shop Now</button>
+</section>
+
+<!-- PRODUCTS -->
+<section id="shop" class="products">
+
+  <div class="product">
+    <img src="https://via.placeholder.com/250">
+    <h3>Denim Jacket</h3>
+    <p>$50</p>
+    <button onclick="addToCart('Denim Jacket',50)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://via.placeholder.com/250">
+    <h3>Graphic Tee</h3>
+    <p>$25</p>
+    <button onclick="addToCart('Graphic Tee',25)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://via.placeholder.com/250">
+    <h3>Hoodie</h3>
+    <p>$40</p>
+    <button onclick="addToCart('Hoodie',40)">Add to Cart</button>
+  </div>
+
+</section>
+
+<!-- CART -->
+<div id="cart">
+  <h2>Your Cart</h2>
+  <div id="cart-items"></div>
+  <h3 id="total"></h3>
+  <button onclick="checkout()">Checkout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
